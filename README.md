@@ -102,4 +102,4 @@ and its PostgreSQL database, and Render generates `JWT_SECRET_KEY` itself.
 
 ## How it was made
 
-Built for Maestro College BE106 with help from an AI coding assistant.
+Built for Maestro College BE106
