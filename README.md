@@ -2,6 +2,9 @@
 
 A Flask API where students keep track of their own assignments and due dates.
 
+**Live:** https://assignment-backend-jwax.onrender.com/health (the first request can take
+about a minute while the free server wakes up)
+
 ## Run it with Docker
 
 You need Git and Docker Desktop.
