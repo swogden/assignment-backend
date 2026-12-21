@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases
+instance/
